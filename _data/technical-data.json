@@ -20,15 +20,6 @@
         }
       },
       {
-        "title": "Bay Sauna",
-        "url": "https://baysauna.co.za",
-        "image": {
-          "mobile": "/assets/images/screenshots/bay-sauna-mobile.png",
-          "desktop": "/assets/images/screenshots/bay-sauna-desktop.png",
-          "scrollImage": "/assets/images/screenshots/bay-sauna-mobile-long.png"
-        }
-      },
-      {
         "title": "EXOS",
         "url": "https://exos.global",
         "image": {
