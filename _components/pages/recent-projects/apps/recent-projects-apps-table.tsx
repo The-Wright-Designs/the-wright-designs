@@ -37,7 +37,7 @@ const RecentProjectsAppsTable = () => {
       </div>
       <ul className="grid">
         {sortedProjects
-          .slice(0, 6)
+          .slice(0, 9)
           .map(({ title, client, year, description, status, image }, index) => {
             return (
               <li
@@ -77,7 +77,7 @@ const RecentProjectsAppsTable = () => {
                       alt={client}
                       width={30}
                       height={30}
-                      className="h-[30px] w-auto justify-self-center"
+                      className="h-[30px] w-auto max-w-full object-contain justify-self-center"
                     />
                   )}
                 </div>

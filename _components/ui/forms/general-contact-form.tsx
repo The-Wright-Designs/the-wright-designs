@@ -139,8 +139,7 @@ const GeneralContactForm = ({ cssClasses }: Props) => {
                   required
                   rows={5}
                   name="message"
-                  placeholder="Type your message
-                  here..."
+                  placeholder="Type your message here..."
                 />
               </div>
 

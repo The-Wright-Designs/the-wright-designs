@@ -2,6 +2,24 @@
   "projectsList": {
     "websites": [
       {
+        "title": "A&I Sheeting",
+        "url": "https://www.roofrefurb.co.za",
+        "image": {
+          "mobile": "/assets/images/screenshots/ai-sheeting-mobile.png",
+          "desktop": "/assets/images/screenshots/ai-sheeting-desktop.png",
+          "scrollImage": "/assets/images/screenshots/ai-sheeting-mobile-long.png"
+        }
+      },
+      {
+        "title": "Sileta Engineers",
+        "url": "https://sileta.co.za",
+        "image": {
+          "mobile": "/assets/images/screenshots/sileta-engineers-mobile.png",
+          "desktop": "/assets/images/screenshots/sileta-engineers-desktop.png",
+          "scrollImage": "/assets/images/screenshots/sileta-engineers-mobile-long.png"
+        }
+      },
+      {
         "title": "Bay Holiday Homes",
         "url": "https://bayholidays.co.za",
         "image": {
@@ -209,15 +227,6 @@
         }
       },
       {
-        "title": "A&I Sheeting",
-        "url": "https://www.roofrefurb.co.za",
-        "image": {
-          "mobile": "/assets/images/screenshots/ai-sheeting-mobile.png",
-          "desktop": "/assets/images/screenshots/ai-sheeting-desktop.png",
-          "scrollImage": "/assets/images/screenshots/ai-sheeting-mobile-long.png"
-        }
-      },
-      {
         "title": "Luna Blue",
         "url": "https://www.lunarblue.co.za",
         "image": {
@@ -234,18 +243,33 @@
           "desktop": "/assets/images/screenshots/neon-productions-desktop.png",
           "scrollImage": "/assets/images/screenshots/neon-productions-mobile-long.png"
         }
-      },
-      {
-        "title": "Sileta Engineers",
-        "url": "https://sileta.co.za",
-        "image": {
-          "mobile": "/assets/images/screenshots/sileta-engineers-mobile.png",
-          "desktop": "/assets/images/screenshots/sileta-engineers-desktop.png",
-          "scrollImage": "/assets/images/screenshots/sileta-engineers-mobile-long.png"
-        }
       }
     ],
     "apps": [
+      {
+        "client": "Glasshouse Country & Maleny News",
+        "title": "Adobe InDesign plugin",
+        "description": "A custom Adobe InDesign plugin and Firebase backend built to eliminate the manual re-typing of print articles into WordPress. With a single click inside InDesign, designers export the spread's IDML layout and cropped photo renditions, which are automatically extracted into structured articles (headlines, standfirsts, body copy, captions, and photos) and pushed as WordPress drafts. The panel returns direct edit links and any warnings so editors can quickly review and publish.",
+        "year": 2026,
+        "status": "Completed",
+        "image": "/assets/images/our-clients/gcn-logo.png"
+      },
+      {
+        "client": "Personal project",
+        "title": "Memory Boom Game",
+        "description": "An installable memory-matching game for kids built with Next.js, playable offline as a PWA in both single-player and two-player pass-and-play modes. Players clear escalating boards while dodging bombs and trick bombs, earning coins to unlock new themed decks and card covers, and discovering rare mystery chests and animated special cards stored in a Treasure Chest. All progress, high scores, and unlocks are saved locally in the browser.",
+        "year": 2026,
+        "status": "Completed",
+        "image": "/assets/images/our-clients/memory-boom-logo.png"
+      },
+      {
+        "client": "Personal project",
+        "title": "Time Tracking app",
+        "description": "An installable PWA time tracking app built with Next.js and React for logging client and project hours offline. It features a start/stop timer with automatic 15-minute rounding, inline editing of project names and durations, dark mode, and local persistence via IndexedDB. Logged entries can be exported directly to Google Sheets via Apps Script, keeping monthly client totals and tracking sheets up to date.",
+        "year": 2026,
+        "status": "Completed",
+        "image": "/assets/images/our-clients/time-tracking-logo.svg"
+      },
       {
         "client": "Smhart Security",
         "title": "Local treasure hunt app for teens",

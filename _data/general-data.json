@@ -31,6 +31,11 @@
   ],
   "ourClients": [
     {
+      "src": "/assets/images/our-clients/gcn-logo.png",
+      "alt": "Glasshouse Country & Maleny News logo",
+      "url": "https://www.gcnews.com.au/"
+    },
+    {
       "src": "/assets/images/our-clients/bay-holiday-homes-logo.png",
       "alt": "Bay Holiday Homes logo",
       "url": "https://bayholidays.co.za/"
