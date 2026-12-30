@@ -1,6 +1,8 @@
 import Image from "next/image";
+import Link from "next/link";
 
 import classNames from "classnames";
+import { ExternalLink } from "lucide-react";
 
 import technicalList from "@/_data/technical-data.json";
 
@@ -38,7 +40,8 @@ const RecentProjectsAppsTable = () => {
       <ul className="grid">
         {sortedProjects
           .slice(0, 9)
-          .map(({ title, client, year, description, status, image }, index) => {
+          .map(
+            ({ title, url, client, year, description, status, image }, index) => {
             return (
               <li
                 key={index}
@@ -54,7 +57,26 @@ const RecentProjectsAppsTable = () => {
                     { "text-white": index % 2 !== 0 },
                   )}
                 >
-                  {title}
+                  {url ? (
+                    <Link
+                      href={url}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className={classNames(
+                        "inline-flex items-center gap-1.5 underline underline-offset-[3px] desktop:hover:opacity-75",
+                        { "text-white": index % 2 !== 0 },
+                      )}
+                    >
+                      {title}
+                      <ExternalLink
+                        size={16}
+                        color={index % 2 !== 0 ? "#FFFFFF" : "#353C42"}
+                        className="shrink-0"
+                      />
+                    </Link>
+                  ) : (
+                    title
+                  )}
                 </h3>
 
                 <div
@@ -109,7 +131,8 @@ const RecentProjectsAppsTable = () => {
                 </p>
               </li>
             );
-          })}
+            },
+          )}
       </ul>
     </>
   );

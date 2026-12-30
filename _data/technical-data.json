@@ -266,6 +266,7 @@
       {
         "client": "Personal project",
         "title": "Memory Boom Game",
+        "url": "https://memoryboomgame.com",
         "description": "An installable memory-matching game for kids, playable offline as a PWA in both single-player and two-player pass-and-play modes. Players clear escalating boards while dodging bombs and trick bombs, earning coins to unlock new themed decks and card covers, and discovering rare mystery chests and animated special cards stored in a Treasure Chest. All progress, high scores, and unlocks are saved locally in the browser.",
         "year": 2026,
         "status": "Completed",
